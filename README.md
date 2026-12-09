@@ -1,1 +1,1 @@
-![GitHub Streak](https://streak-stats.demolab.com/?user=ArcticArua&theme=dark)
+[![GitHub Streak](https://streak-stats.demolab.com?user=ArcticArua&theme=tokyonight&hide_border=true&timezone=UTC%20-8&background=0C1630&fire=00B8FF&currStreakNum=EBEBEB&sideNums=EBEBEB&stroke=EBEBEB&currStreakLabel=EBEBEB&sideLabels=B7B7B7&dates=7F7F7F)](https://git.io/streak-stats)
