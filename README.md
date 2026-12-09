@@ -1,1 +1,1 @@
-[![GitHub Streak](https://streak-stats.demolab.com?user=ArcticArua&theme=tokyonight&hide_border=true&background=0D1117&fire=00B8FF&currStreakNum=EBEBEB&sideNums=EBEBEB&stroke=EBEBEB&currStreakLabel=EBEBEB&sideLabels=B7B7B7&dates=7F7F7F)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=ArcticArua&hide_border=true&background=0D1117&fire=00B8FF&currStreakNum=EBEBEB&sideNums=EBEBEB&stroke=EBEBEB&currStreakLabel=EBEBEB&sideLabels=B7B7B7&dates=7F7F7F&ring=132642)](https://git.io/streak-stats)
